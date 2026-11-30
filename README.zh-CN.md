@@ -29,6 +29,7 @@ npx owfadev upgrade             # 之后：更新框架，实例数据不动
 - 资产丢进 `vault/`，任意格式——**map** 为每份登记 SHA-256 与 Markdown 代理页；**query** 带引用作答（热缓存 → 索引 → 全文 → 原文）；**check** 体检健康
 - 对话经 **save** 蒸馏为原生笔记；用户画像驱动个性化；索引、标签与运行日志自动维护
 - 外部信息源以域接入：cuhksz 拉课件、作业与成绩；lark / email / bili / qq 把各自平台变成可检索领地——按需安装，卸载不伤数据
+- 索引只付一次：[成本](.owfa/docs/zh/cost.md) 实测了重复提问相对重读全文的成本——含方法与这个测量本身的边界
 
 命令分三层：**owfa-check / owfa-docs / owfa-kernel / owfa-plugin** 是框架自带（任何工作区都在，协议不预设）；其余随协议套件或包到达——缺哪个命令，就说明缺哪一层。
 
@@ -62,6 +63,7 @@ npx owfadev upgrade             # 之后：更新框架，实例数据不动
 - [快速上手](.owfa/docs/zh/quickstart.md) 五分钟路径 · [部署](.owfa/docs/zh/deployment.md) 组件、通道、升级
 - [包机制](.owfa/docs/zh/packages.md) · [开发者](.owfa/docs/zh/developer.md) 插件落位 · [发布](.owfa/docs/zh/releasing.md) 发版手册
 - [内核](.owfa/docs/zh/kernel.md) 内核机制 · [命名](.owfa/docs/zh/naming.md) 名字、层次、撞名政策
+- [成本](.owfa/docs/zh/cost.md) 索引省下多少 token，在真实课件上实测
 - [personal 协议](https://github.com/owfadev/owfa-personal/blob/master/docs/zh/protocol.md) 默认协议自己的章程
 
 ## 许可

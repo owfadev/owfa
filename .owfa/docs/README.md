@@ -27,3 +27,4 @@ This documentation set covers the **kernel and the channel** (protocol-agnostic)
 - [agent-behavior.md](agent-behavior.md) — agent behavior self-checks.
 - [abi.md](abi.md) — the protocol ABI: the four-semantics calling contract, compat intervals, and the R11 qualification line.
 - [map.md](map.md) — the map mechanism: vault assets → wiki proxy pages.
+- [cost.md](cost.md) — what an index saves, measured on private courseware (a domain package on top of the personal protocol).

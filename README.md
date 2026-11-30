@@ -29,6 +29,7 @@ First use: open an agent session at the workspace root, drop a file in and say "
 - Drop assets into `vault/`, any format — **map** registers each with SHA-256 and a markdown proxy page; **query** answers with cited results (hot cache → index → grep → source); **check** audits health
 - Conversations distill into native notes via **save**; a living user profile drives personalization; index, tags and the run log maintain themselves
 - External sources attach as domains: cuhksz pulls courseware, assignments and grades; lark / email / bili / qq bring their platforms in as queryable territory — installed when needed, removable without data loss
+- The index pays once: [cost](.owfa/docs/cost.md) measures what a repeated question costs against re-reading the source — with the method and the limits of that measurement
 
 Commands are tiered: **owfa-check / owfa-docs / owfa-kernel / owfa-plugin** are framework built-ins (every workspace, protocol-neutral); the rest ride with their protocol suite or package — a missing command means a missing layer.
 
@@ -62,6 +63,7 @@ The intended surface is packages: a connector skill, a domain package, or a core
 - [quickstart](.owfa/docs/quickstart.md) — five-minute path · [deployment](.owfa/docs/deployment.md) — components, channels, upgrades
 - [packages](.owfa/docs/packages.md) — package mechanism · [developer](.owfa/docs/developer.md) — where a plugin lands · [releasing](.owfa/docs/releasing.md) — release runbook
 - [kernel](.owfa/docs/kernel.md) — kernel mechanics · [naming](.owfa/docs/naming.md) — the name, layers, collision policy
+- [cost](.owfa/docs/cost.md) — what an index saves, measured on courseware
 - [personal protocol](https://github.com/owfadev/owfa-personal/blob/master/docs/protocol.md) — the default protocol's own charter
 
 ## License

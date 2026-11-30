@@ -26,3 +26,4 @@
 - [agent-behavior.md](agent-behavior.md) —— agent 行为自检。
 - [abi.md](abi.md) —— 协议 ABI：四语义调用契约、compat 区间、R11 合格线。
 - [map.md](map.md) —— map 机制：vault 资产 → wiki 代理页。
+- [cost.md](cost.md) —— 索引省下多少 token，在私有课件上实测（personal 协议 + 一个域包）。
